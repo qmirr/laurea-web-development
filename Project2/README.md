@@ -80,7 +80,7 @@ Tein projektin itsenäisesti.
 - **Mitä parantaisin, jos aikaa olisi enemmän?** Lisäisin sovellukseen uusia asemia ja kehittäisin ulkoasua sekä hakutoimintoa.
 - **Mitä opin?** Opin lisää HTML:n, CSS:n ja JavaScriptin käytöstä sekä siitä, miten ulkoista rajapintaa voidaan hyödyntää verkkosovelluksessa.
 - **Mikä jäi epäselväksi tai mistä haluaisin oppia lisää?** Haluaisin oppia lisää rajapintojen käytöstä ja JavaScriptin monipuolisemmista ominaisuuksista.
-- **Oma arvio projektista:** 8/10 pistettä.
+- **Oma arvio projektista:** 6/10 pistettä.
 
 ## Lähteet ja kiitokset
 
