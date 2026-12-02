@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Workshop 5: Eläinlomakkeet ja localStorage</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+<main>
+    <header>
+        <p class="course">Web Development 1</p>
+        <h1>🐾 Workshop 5: Eläinlomakkeet ja localStorage</h1>
+        <p>Eläinten hoitomuistio ja eläinkummimaksun laskuri.</p>
+    </header>
+
+    <section>
+        <h2>Harjoitus 1: Eläimen hoitolomake</h2>
+
+        <form id="animalForm" novalidate>
+            <label for="animalName">Eläimen nimi</label>
+            <input id="animalName" type="text" required>
+            <span id="nameError" class="error"></span>
+
+            <label for="animalSpecies">Laji</label>
+            <input id="animalSpecies" type="text" required>
+            <span id="speciesError" class="error"></span>
+
+            <label for="careNote">Hoitomuistio</label>
+            <textarea id="careNote" rows="3" required></textarea>
+            <span id="noteError" class="error"></span>
+
+            <button type="submit">Lisää eläin</button>
+        </form>
+
+        <p id="formResult" role="status"></p>
+    </section>
+
+    <section>
+        <h2>Harjoitus 2: Eläinkummimaksun laskuri</h2>
+
+        <p>Yli 2 vuodesta saa 20 % alennuksen.
+        Vähintään 5 vuodesta saa lisäksi 5 € alennuksen.</p>
+
+        <form id="sponsorForm" novalidate>
+            <label for="animalType">Eläin</label>
+
+            <select id="animalType">
+                <option value="10">Norsu – 10 € / vuosi</option>
+                <option value="15">Pingviini – 15 € / vuosi</option>
+                <option value="20">Panda – 20 € / vuosi</option>
+                <option value="25">Tiikeri – 25 € / vuosi</option>
+            </select>
+
+            <label for="years">Vuosia</label>
+            <input id="years" type="number" min="1" step="1" value="1">
+
+            <button type="submit">Laske</button>
+        </form>
+
+        <p id="cost" role="status">Yhteensä: ei vielä laskettu.</p>
+        <p id="discountMessage"></p>
+    </section>
+
+    <section>
+        <h2>Harjoitus 3: Eläimen tallentaminen</h2>
+        <p>Eläimen tiedot tallennetaan automaattisesti localStorageen,
+        kun hoitolomake lähetetään onnistuneesti.</p>
+    </section>
+
+    <section>
+        <h2>Harjoitus 4: Eläimen lataaminen</h2>
+
+        <div class="actions">
+            <button type="button" id="loadAnimal">
+                Lataa eläin
+            </button>
+
+            <button type="button" id="clearAnimal" class="secondary">
+                Poista tallennettu eläin
+            </button>
+        </div>
+
+        <p id="savedAnimal" class="saved" role="status">
+            Tallennetun eläimen tiedot näkyvät tässä.
+        </p>
+    </section>
+
+    <section>
+        <h2>Pohdinta: sessionStorage ja localStorage</h2>
+        <p>localStorage säilyttää tiedot selaimen sulkemisen jälkeen.
+        sessionStorage säilyttää tiedot välilehden istunnon ajan.</p>
+    </section>
+
+    <footer>
+        <p>Web Development 1 – Workshop 5</p>
+    </footer>
+</main>
+</body>
+</html>
