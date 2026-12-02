@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Train Tracker 2.0</title>
+
+    <!-- Bootstrap CSS library -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- jQuery library -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
+
+    <!-- Application JavaScript -->
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header class="text-center">
+        <h1>TRAIN<span>TRACKER</span></h1>
+        <p>LIVE FINNISH TRAIN INFORMATION</p>
+    </header>
+
+    <main>
+        <section class="search-box rounded-4 shadow">
+            <h2>Find your train</h2>
+
+            <label for="station" class="form-label">
+                Choose train station
+            </label>
+
+            <select id="station" class="form-select mb-3">
+                <option value="HKI">Helsinki</option>
+                <option value="PSL">Pasila</option>
+                <option value="TKL">Tikkurila</option>
+                <option value="TPE">Tampere</option>
+            </select>
+
+            <label for="search" class="form-label">
+                Search by train number or line
+            </label>
+
+            <input
+                id="search"
+                class="form-control mb-3"
+                type="text"
+                placeholder="Example: 123 or I"
+            >
+
+            <button id="search-button" class="btn btn-info w-100">
+                SEARCH TRAINS
+            </button>
+
+            <p class="info-text mt-3">
+                Live train information from Finnish railway stations.
+            </p>
+        </section>
+
+        <section class="results rounded-4 shadow">
+            <h2>Station timetable</h2>
+            <p id="station-name">Choose a station to see trains.</p>
+            <p id="message" aria-live="polite"></p>
+            <div id="train-list"></div>
+        </section>
+    </main>
+
+    <footer class="text-center">
+        <p>Train Tracker 2.0 © 2026</p>
+        <p>Data provided by Digitraffic / Fintraffic</p>
+    </footer>
+
+</body>
+</html>

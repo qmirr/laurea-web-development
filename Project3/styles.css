@@ -1,0 +1,193 @@
+
+/* General page styling */
+body {
+    font-family: Arial, sans-serif;
+    background: #101820;
+    color: white;
+    min-height: 100vh;
+}
+
+/* Header */
+header {
+    padding: 40px 15px;
+    background: #080d12;
+    border-bottom: 3px solid #00c2a8;
+}
+
+header h1 {
+    font-size: 36px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+header h1 span {
+    color: #00c2a8;
+}
+
+header p {
+    color: #aab7c4;
+    margin-top: 8px;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+/* Main content */
+main {
+    width: 90%;
+    max-width: 1000px;
+    margin: 35px auto;
+}
+
+/* Search section */
+.search-box {
+    background: #1b2935;
+    padding: 30px;
+    margin-bottom: 30px;
+    border: 1px solid #304352;
+}
+
+h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+/* Bootstrap form customization */
+.form-label {
+    color: #c5d0d9;
+}
+
+.form-control,
+.form-select {
+    background-color: #101820;
+    color: white;
+    border: 1px solid #40515f;
+    padding: 12px;
+}
+
+.form-control::placeholder {
+    color: #8b9aa7;
+}
+
+.form-select {
+    color-scheme: dark;
+    padding-right: 36px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    background-color: #101820;
+    color: white;
+    border-color: #00c2a8;
+    box-shadow: 0 0 0 3px rgba(0, 194, 168, 0.2);
+}
+
+/* Customize the Bootstrap button */
+.btn-info {
+    --bs-btn-color: #071411;
+    --bs-btn-bg: #00c2a8;
+    --bs-btn-border-color: #00c2a8;
+    --bs-btn-hover-bg: #00a991;
+    --bs-btn-hover-border-color: #00a991;
+
+    padding: 13px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.info-text {
+    color: #aab7c4;
+    font-size: 13px;
+    text-align: center;
+    margin-bottom: 0;
+}
+
+/* Results section */
+.results {
+    background: #16222c;
+    padding: 25px;
+    margin-bottom: 40px;
+}
+
+#station-name {
+    color: #00c2a8;
+    font-weight: bold;
+}
+
+#message {
+    color: #ffc857;
+    margin: 15px 0;
+}
+
+/* Responsive train card layout */
+#train-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+/* Individual train cards */
+.train-card {
+    background: #1b2935;
+    padding: 20px;
+    border-radius: 12px;
+    border-left: 4px solid #00c2a8;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    transition: transform 0.2s, background-color 0.2s;
+}
+
+.train-card:hover {
+    transform: translateY(-3px);
+    background-color: #223442;
+}
+
+.train-card h3 {
+    font-size: 21px;
+    font-weight: bold;
+    margin-bottom: 12px;
+    color: #00c2a8;
+}
+
+.train-card p {
+    color: #c5d0d9;
+    margin-bottom: 6px;
+}
+
+/* Delay information */
+.train-card .delay {
+    color: #ffc857;
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+/* Footer */
+footer {
+    padding: 25px;
+    color: #8b9aa7;
+    font-size: 13px;
+    border-top: 1px solid #263642;
+}
+
+footer p {
+    margin-bottom: 5px;
+}
+
+/* Mobile layout */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 26px;
+    }
+
+    main {
+        width: 92%;
+        margin: 25px auto;
+    }
+
+    .search-box,
+    .results {
+        padding: 18px;
+    }
+
+    #train-list {
+        grid-template-columns: 1fr;
+    }
+}
